@@ -1,0 +1,27 @@
+:root {
+  --serigo-ink: #14213d;
+  --serigo-blue: #2f6bff;
+  --serigo-paper: #f6f8fc;
+}
+
+.stApp {
+  background: var(--serigo-paper);
+  color: var(--serigo-ink);
+}
+
+.stButton > button {
+  border-radius: 0.75rem;
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.stButton > button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px #14213d20;
+}
+
+@keyframes serigo-fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+section.main > div { animation: serigo-fade-in 280ms ease-out; }

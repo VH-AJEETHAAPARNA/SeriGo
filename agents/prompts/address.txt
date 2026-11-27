@@ -1,0 +1,3 @@
+Normalize the provided delivery address without guessing missing details.
+Return only JSON with keys normalized_address and uncertain_fields.
+Address: {{address}}

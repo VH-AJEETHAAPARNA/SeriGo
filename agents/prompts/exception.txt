@@ -1,0 +1,4 @@
+Summarize the supplied evidence neutrally. Do not decide the exception.
+Return only JSON with summary and evidence_ids (use the evidence item numbers).
+Evidence:
+{{evidence}}

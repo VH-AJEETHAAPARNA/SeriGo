@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+data/generated/
+evaluation/reports/
+frontend/node_modules/
+*.db
+*.sqlite
+*.sqlite3
+.coverage
+htmlcov/
+.streamlit/secrets.toml

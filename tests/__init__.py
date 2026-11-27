@@ -1,0 +1,1 @@
+"""SeriGo test package."""

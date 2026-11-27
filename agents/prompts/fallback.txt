@@ -1,0 +1,4 @@
+Rank only the supplied fallback option IDs for suitability. Do not invent IDs.
+Return only JSON with ranked_option_ids and reasons.
+Options: {{options}}
+Customer context: {{context}}

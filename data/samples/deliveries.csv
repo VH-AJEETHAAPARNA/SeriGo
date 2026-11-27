@@ -1,0 +1,4 @@
+id,customer_name,address,latitude,longitude,service_date
+DEMO-001,Avery Chen,"123 Oak Street, Springfield, ST 94103",37.775,-122.419,2026-11-25
+DEMO-002,Jordan Lee,"48 Maple Avenue, Springfield, ST 94107",37.761,-122.398,2026-11-25
+DEMO-003,Sam Patel,"Missing number, Springfield",37.789,-122.408,2026-11-25
